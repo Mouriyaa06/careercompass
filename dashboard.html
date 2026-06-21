@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass Dashboard</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f7fc;
+            padding:20px;
+        }
+
+        .container{
+            max-width:800px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align:center;
+            color:#2c3e50;
+        }
+
+        .info{
+            margin:15px 0;
+            font-size:18px;
+        }
+
+        .skills{
+            margin-top:15px;
+        }
+
+        button{
+            margin-top:20px;
+            padding:12px 20px;
+            border:none;
+            border-radius:8px;
+            background:#3498db;
+            color:white;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#2980b9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📊 Career Compass Dashboard</h1>
+
+    <div class="info">
+        <strong>👤 Name:</strong>
+        <span id="name"></span>
+    </div>
+
+    <div class="info">
+        <strong>🏫 Department:</strong>
+        <span id="department"></span>
+    </div>
+
+    <div class="info">
+        <strong>📚 Year:</strong>
+        <span id="year"></span>
+    </div>
+
+    <div class="info">
+        <strong>🧠 Aptitude Score:</strong>
+        <span id="score"></span>/5
+    </div>
+
+    <div class="info">
+        <strong>🎯 Recommended Career:</strong>
+        <span id="career"></span>
+    </div>
+
+    <div class="skills">
+        <strong>✅ Selected Skills:</strong>
+        <p id="skills"></p>
+    </div>
+
+    <button onclick="window.location.href='index.html'">
+        🏠 Back to Home
+    </button>
+
+</div>
+
+<script>
+
+document.getElementById("name").innerText =
+localStorage.getItem("name") || "Not Available";
+
+document.getElementById("department").innerText =
+localStorage.getItem("department") || "Not Available";
+
+document.getElementById("year").innerText =
+localStorage.getItem("year") || "Not Available";
+
+document.getElementById("score").innerText =
+localStorage.getItem("score") || "0";
+
+document.getElementById("career").innerText =
+localStorage.getItem("career") || "Not Available";
+
+let skills = JSON.parse(localStorage.getItem("skills")) || [];
+
+document.getElementById("skills").innerHTML =
+skills.map(skill => "✔️ " + skill).join("<br>");
+
+</script>
+
+</body>
+</html>

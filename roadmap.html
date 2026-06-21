@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Roadmap</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f7fc;
+            padding:20px;
+        }
+
+        .container{
+            max-width:800px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align:center;
+            color:#2c3e50;
+        }
+
+        li{
+            margin:10px 0;
+            font-size:18px;
+        }
+
+        button{
+            margin-top:20px;
+            padding:12px 20px;
+            background:#3498db;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1 id="careerTitle"></h1>
+
+    <ul id="roadmap"></ul>
+
+    <button onclick="window.location.href='dashboard.html'">
+        Go To Dashboard
+    </button>
+
+</div>
+
+<script>
+
+let career = localStorage.getItem("career");
+
+document.getElementById("careerTitle").innerText =
+career + " Roadmap";
+
+let roadmap = document.getElementById("roadmap");
+
+if(career === "Software Developer"){
+    roadmap.innerHTML = `
+    <li>💻 Learn HTML, CSS, JavaScript</li>
+    <li>🐍 Learn Python or Java</li>
+    <li>📂 Build Projects</li>
+    <li>🏢 Apply for Internships</li>`;
+}
+
+else if(career === "Business Manager"){
+    roadmap.innerHTML = `
+    <li>📈 Learn Marketing</li>
+    <li>💰 Learn Finance Basics</li>
+    <li>👑 Develop Leadership Skills</li>
+    <li>🚀 Build Business Ideas</li>`;
+}
+
+else if(career === "UI/UX Designer"){
+    roadmap.innerHTML = `
+    <li>🎨 Learn Design Principles</li>
+    <li>🖌 Learn Figma</li>
+    <li>📱 Create App Designs</li>
+    <li>💼 Build Portfolio</li>`;
+}
+
+else if(career === "Data Analyst"){
+    roadmap.innerHTML = `
+    <li>📊 Learn Excel</li>
+    <li>🐍 Learn Python</li>
+    <li>🗄 Learn SQL</li>
+    <li>📈 Learn Power BI</li>`;
+}
+
+else if(career === "Content Writer"){
+    roadmap.innerHTML = `
+    <li>✍ Improve Writing Skills</li>
+    <li>📚 Learn Content Marketing</li>
+    <li>🌐 Start Blogging</li>
+    <li>💼 Build Portfolio</li>`;
+}
+
+</script>
+
+</body>
+</html>

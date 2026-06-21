@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>Welcome to Career Compass</h1>
+
+        <p>
+            Enter your details to begin your assessment.
+        </p>
+
+        <input type="text"
+               id="name"
+               placeholder="Student Name">
+
+        <select id="department">
+
+            <option>Select Department</option>
+
+            <option>B.Sc Computer Science</option>
+            <option>BCA</option>
+            <option>B.Com</option>
+            <option>BBA</option>
+            <option>B.Sc Mathematics</option>
+            <option>B.Sc Physics</option>
+            <option>Other</option>
+
+        </select>
+
+        <select id="year">
+
+            <option>Select Year</option>
+
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>Final Year</option>
+
+        </select>
+
+        <button class="login-btn" onclick="saveStudent()">
+    Start Assessment
+</button>
+
+    </div>
+<script src="script.js"></script>
+<script>
+function saveStudent() {
+
+    localStorage.setItem(
+        "name",
+        document.getElementById("name").value
+    );
+
+    localStorage.setItem(
+        "department",
+        document.getElementById("department").value
+    );
+
+    localStorage.setItem(
+        "year",
+        document.getElementById("year").value
+    );
+
+    window.location.href = "test.html";
+}
+</script>
+</body>
+
+</html>

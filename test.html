@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career Compass - Aptitude Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .question {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 5px 0;
+        }
+
+        button {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Aptitude Test</h1>
+
+    <form id="testForm">
+
+        <div class="question">
+            <p>1.A can complete a piece of work in 12 days, and B can complete the same work in 18 days.
+If they work together, in how many days will the work be completed?</p>
+            <label><input type="radio" name="q1" value="6 Days"> 6 Days</label>
+            <label><input type="radio" name="q1" value="7.2Days"> 7.2 Days</label>
+            <label><input type="radio" name="q1" value="9 Days"> 9 Days</label>
+        </div>
+
+        <div class="question">
+            <p>2. CAT = 24
+DOG = 26
+
+Then what is the code for BAT?</p>
+            <label><input type="radio" name="q2" value="11"> 11</label>
+            <label><input type="radio" name="q2" value="21"> 21</label>
+            <label><input type="radio" name="q2" value="20"> 20</label>
+        </div>
+
+        <div class="question">
+            <p>3. Which word is a synonym of “BENEVOLENT"?</p>
+            <label><input type="radio" name="q3" value="Joyful"> Joyful</label>
+            <label><input type="radio" name="q3" value="kind"> kind</label>
+            <label><input type="radio" name="q3" value="Angry"> Angry</label>
+        </div>
+
+        <div class="question">
+            <p>4. What comes next? 2, 4, 6, 8, ?</p>
+            <label><input type="radio" name="q4" value="10"> 10</label>
+            <label><input type="radio" name="q4" value="12"> 12</label>
+            <label><input type="radio" name="q4" value="14"> 14</label>
+        </div>
+
+        <div class="question">
+
+            <p>5. x = [1, 2, 3]
+                  y = x
+                 y.append(4)
+                 print(x)</p>
+            <label><input type="radio" name="q5" value="[1,2,3,4]"> [1,2,3,4]</label>
+            <label><input type="radio" name="q5" value="[4]"> [4]</label>
+            <label><input type="radio" name="q5" value="ERROR"> ERROR</label>
+        </div>
+
+        <button type="button" onclick="calculateScore()">Submit Test</button>
+
+    </form>
+</div>
+
+<script>
+function calculateScore() {
+
+    let score = 0;
+
+    if(document.querySelector('input[name="q1"]:checked')?.value === "7.2 Days") score++;
+    if(document.querySelector('input[name="q2"]:checked')?.value === "20") score++;
+    if(document.querySelector('input[name="q3"]:checked')?.value === "kind") score++;
+    if(document.querySelector('input[name="q4"]:checked')?.value === "10") score++;
+    if(document.querySelector('input[name="q5"]:checked')?.value === "[1,2,3,4]") score++;
+
+    localStorage.setItem("score", score);
+
+    alert("Your Score: " + score + "/5");
+
+    window.location.href = "skills.html";
+}
+</script>
+
+</body>
+</html>

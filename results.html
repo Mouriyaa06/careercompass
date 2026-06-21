@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Recommendation</title>
+
+```
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#f4f7fc;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        margin:0;
+    }
+
+    .card{
+        background:white;
+        padding:30px;
+        border-radius:12px;
+        box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        text-align:center;
+        width:600px;
+    }
+
+    h1{
+        color:#2c3e50;
+    }
+
+    h2{
+        color:#3498db;
+        margin-top:20px;
+    }
+
+    p{
+        font-size:16px;
+        color:#555;
+    }
+
+    button{
+        margin-top:20px;
+        padding:12px 20px;
+        border:none;
+        border-radius:8px;
+        background:#3498db;
+        color:white;
+        cursor:pointer;
+        font-size:16px;
+    }
+
+    button:hover{
+        background:#2980b9;
+    }
+</style>
+```
+
+</head>
+<body>
+
+<div class="card">
+
+```
+<h1>Your Recommended Career</h1>
+<h2 id="career"></h2>
+
+<h3>Your Selected Skills</h3>
+<p id="selectedSkills"></p>
+
+<p id="description"></p>
+
+<h2 id="career"></h2>
+
+<p id="description"></p>
+
+<button onclick="window.location.href='roadmap.html'">
+    View Career Roadmap
+</button>
+```
+
+</div>
+
+<script>
+
+let skills = JSON.parse(localStorage.getItem("skills")) || [];
+
+let career = "";
+let description = "";
+
+if (
+    skills.includes("Python") ||
+    skills.includes("Java") ||
+    skills.includes("Web Development")
+){
+    career = "Software Developer";
+    description = "You have strong programming and technical skills.";
+}
+else if (
+    skills.includes("Data Analysis")
+){
+    career = "Data Analyst";
+    description = "You enjoy working with data, numbers and insights.";
+}
+else if (
+    skills.includes("Graphic Design") ||
+    skills.includes("UI/UX Design") ||
+    skills.includes("Video Editing") ||
+    skills.includes("Content Creation")
+){
+    career = "UI/UX Designer";
+    description = "You have creative thinking and design skills.";
+}
+else if (
+    skills.includes("Marketing") ||
+    skills.includes("Sales") ||
+    skills.includes("Leadership") ||
+    skills.includes("Entrepreneurship")
+){
+    career = "Business Manager";
+    description = "You have strong business and management abilities.";
+}
+else if (
+    skills.includes("Communication") ||
+    skills.includes("Public Speaking") ||
+    skills.includes("Writing")
+){
+    career = "Content Writer";
+    description = "You have excellent communication and expression skills.";
+}
+else{
+    career = "Career Explorer";
+    description = "Explore more skills to discover your ideal career path.";
+}
+localStorage.setItem("career", career);
+
+document.getElementById("career").innerText = career;
+document.getElementById("description").innerText = description;
+
+</script>
+
+</body>
+</html>

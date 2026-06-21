@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass - Skills Selection</title>
+
+```
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f7fc;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+    }
+
+    p {
+        text-align: center;
+        color: #555;
+    }
+
+    h3 {
+        color: #3498db;
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 5px;
+        margin-top: 25px;
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    label {
+        background: #f8f9fa;
+        padding: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        display: block;
+    }
+
+    label:hover {
+        background: #eaf4ff;
+    }
+
+    input[type="checkbox"] {
+        margin-right: 8px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 14px;
+        margin-top: 30px;
+        background: #3498db;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 17px;
+        cursor: pointer;
+    }
+
+    .btn:hover {
+        background: #2980b9;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="container">
+
+```
+<h1>Select Your Skills</h1>
+
+<p>Choose the skills that best describe you.</p>
+<!-- 💻 Technology -->
+
+<label><input type="checkbox" value="Python"> 🐍 Python</label>
+<label><input type="checkbox" value="Java"> ☕ Java</label>
+<label><input type="checkbox" value="Web Development"> 🌐 Web Development</label>
+<label><input type="checkbox" value="Data Analysis"> 📊 Data Analysis</label>
+
+<!-- 🎨 Design & Creativity -->
+
+<label><input type="checkbox" value="Graphic Design"> 🎨 Graphic Design</label>
+<label><input type="checkbox" value="UI/UX Design"> 🖌️ UI/UX Design</label>
+<label><input type="checkbox" value="Video Editing"> 🎬 Video Editing</label>
+<label><input type="checkbox" value="Content Creation"> ✍️ Content Creation</label>
+
+<!-- 📈 Business & Management -->
+
+<label><input type="checkbox" value="Marketing"> 📢 Marketing</label>
+<label><input type="checkbox" value="Sales"> 💰 Sales</label>
+<label><input type="checkbox" value="Leadership"> 👑 Leadership</label>
+<label><input type="checkbox" value="Entrepreneurship"> 🚀 Entrepreneurship</label>
+
+<!-- 🗣️ Communication -->
+
+<label><input type="checkbox" value="Public Speaking"> 🎤 Public Speaking</label>
+<label><input type="checkbox" value="Communication"> 💬 Communication</label>
+<label><input type="checkbox" value="Writing"> 📝 Writing</label>
+<label><input type="checkbox" value="Teamwork"> 🤝 Teamwork</label>
+
+<!-- 🧠 Problem Solving -->
+
+<label><input type="checkbox" value="Critical Thinking"> 🧩 Critical Thinking</label>
+<label><input type="checkbox" value="Problem Solving"> 🔍 Problem Solving</label>
+<label><input type="checkbox" value="Logical Reasoning"> 🧠 Logical Reasoning</label>
+<label><input type="checkbox" value="Decision Making"> ✅ Decision Making</label>
+</div>
+
+<button class="btn" onclick="saveSkills()">
+    Get Career Recommendation
+</button>
+
+```
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* MAIN BACKGROUND */
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+/* HERO SECTION */
+.hero{
+    text-align:center;
+    padding:120px 20px;
+    color:white;
+}
+
+.hero h1{
+    font-size:70px;
+    color:white;
+}
+
+.hero h2{
+    margin-top:15px;
+    color:#ffb703; /* orange accent */
+    font-size:32px;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:20px;
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+    color:#e5e7eb;
+}
+
+/* START BUTTON */
+.start-btn{
+    margin-top:30px;
+    padding:15px 40px;
+    border:none;
+    border-radius:30px;
+    background:#ffb703;
+    color:#1e3a8a;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.start-btn:hover{
+    transform:scale(1.05);
+    background:#f59e0b;
+}
+
+/* ABOUT SECTION */
+.about{
+    width:80%;
+    max-width:900px;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.about h2{
+    color:#1e3a8a;
+    margin-bottom:15px;
+}
+
+.about p{
+    color:#374151;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* LOGIN */
+.login-container{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    margin:100px auto;
+    text-align:center;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-container h1{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+.login-container p{
+    color:#6b7280;
+    margin-bottom:25px;
+}
+
+/* INPUTS */
+input, select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+/* LOGIN BUTTON */
+.login-container button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#ffb703;
+    color:#1e3a8a;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* SKILLS PAGE */
+.container{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:25px;
+}
+
+h3{
+    color:#1e3a8a;
+    margin-top:20px;
+    border-bottom:2px solid #ffb703;
+    padding-bottom:5px;
+}
+
+label{
+    display:block;
+    margin:10px 0;
+    font-size:16px;
+    color:#374151;
+}
+
+input[type="checkbox"]{
+    margin-right:10px;
+    transform:scale(1.2);
+}
+
+/* BUTTONS */
+button{
+    width:100%;
+    padding:12px;
+    margin-top:25px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ffb703;
+    color:#1e3a8a;
+}
